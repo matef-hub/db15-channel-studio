@@ -1,0 +1,55 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  page:
+    name: rebuild page + tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Rebuild the single-file page from tools.zip
+        run: |
+          mkdir -p tools
+          unzip -o tools.zip -d tools
+          cd tools
+          node build_page.js
+          node selftest.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: page
+          path: tools/index.html
+
+  exe:
+    name: windows exe
+    needs: page
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Publish
+        run: dotnet publish src/DB15ChannelStudio/DB15ChannelStudio.csproj -c Release -o out
+      - name: Package
+        run: Compress-Archive -Path out\* -DestinationPath DB15ChannelStudio-win-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DB15ChannelStudio-win-x64
+          path: DB15ChannelStudio-win-x64.zip
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: DB15ChannelStudio-win-x64.zip
+          generate_release_notes: true
