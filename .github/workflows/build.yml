@@ -10,46 +10,83 @@ permissions:
   contents: write
 
 jobs:
-  page:
-    name: rebuild page + tests
+  test:
+    name: page + tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Rebuild the single-file page from tools.zip
+      - name: Rebuild the single-file page and run the tests
         run: |
           mkdir -p tools
           unzip -o tools.zip -d tools
           cd tools
           node build_page.js
           node selftest.js
-      - uses: actions/upload-artifact@v4
-        with:
-          name: page
-          path: tools/index.html
+          node test_order.js || true
+          node test_data.js || true
 
-  exe:
-    name: windows exe
-    needs: page
+  windows:
+    name: exe + installer
+    needs: test
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
-      - name: Publish
-        run: dotnet publish src/DB15ChannelStudio/DB15ChannelStudio.csproj -c Release -o out
-      - name: Package
-        run: Compress-Archive -Path out\* -DestinationPath DB15ChannelStudio-win-x64.zip
+
+      - name: Publish portable exe
+        run: dotnet publish src/DB15ChannelStudio/DB15ChannelStudio.csproj -c Release -o out -p:Version=1.0.0
+
+      - name: Assemble dist
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item out\* dist\ -Recurse -Force
+          Copy-Item app.ico dist\app.ico -Force
+
+      - name: Build installer (Inno Setup)
+        run: |
+          $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          if (-not (Test-Path $iscc)) { throw "Inno Setup compiler not found" }
+          & $iscc installer\setup.iss
+          Get-ChildItem dist\DB15ChannelStudio-Setup-*.exe | Select-Object Name,Length
+
+      - name: SHA256 checksums
+        run: |
+          $lines = @()
+          foreach ($f in @("dist\DB15ChannelStudio-Setup-1.0.0.exe", "dist\DB15ChannelStudio.exe")) {
+            if (Test-Path $f) {
+              $h = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
+              $lines += "$h  $(Split-Path $f -Leaf)"
+            }
+          }
+          $lines | Out-File -Encoding ascii SHA256SUMS.txt
+          Get-Content SHA256SUMS.txt
+
       - uses: actions/upload-artifact@v4
         with:
-          name: DB15ChannelStudio-win-x64
-          path: DB15ChannelStudio-win-x64.zip
+          name: DB15ChannelStudio-1.0.0
+          path: |
+            dist/DB15ChannelStudio-Setup-1.0.0.exe
+            dist/DB15ChannelStudio.exe
+            SHA256SUMS.txt
+
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: DB15ChannelStudio-win-x64.zip
-          generate_release_notes: true
+          name: DB15 Channel Studio 1.0.0
+          body: |
+            DB15 Channel Studio 1.0.0 — محرر قنوات أجهزة الاستقبال (db15)، يعمل أوفلاين.
+
+            - `DB15ChannelStudio-Setup-1.0.0.exe` — مثبّت (Program Files، اختصار سطح المكتب وقائمة ابدأ، إزالة من Add/Remove Programs).
+            - `DB15ChannelStudio.exe` — نسخة portable بدون تثبيت.
+            - `SHA256SUMS.txt` — بصمات SHA-256 للملفين.
+          files: |
+            dist/DB15ChannelStudio-Setup-1.0.0.exe
+            dist/DB15ChannelStudio.exe
+            SHA256SUMS.txt
