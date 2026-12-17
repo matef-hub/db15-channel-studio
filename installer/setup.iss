@@ -1,5 +1,5 @@
 #define AppName "DB15 Channel Studio"
-#define AppVersion "1.0.1"
+#define AppVersion "1.0.2"
 #define AppPublisher "Mohamed Atef"
 #define AppURL "https://ateflaw.com"
 #define AppExe "DB15ChannelStudio.exe"
@@ -29,7 +29,7 @@ PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
-VersionInfoVersion=1.0.1.0
+VersionInfoVersion=1.0.2.0
 VersionInfoCompany={#AppPublisher}
 VersionInfoDescription={#AppName} Setup
 
