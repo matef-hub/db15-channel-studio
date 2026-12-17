@@ -176,6 +176,8 @@
     sel = list.slice(i, j + 1);
   }
 
+  function ICO(n){return '<svg class="ico" aria-hidden="true"><use href="#i-'+n+'"/></svg>';}
+
   /* ---------- user DB: transponders learned from the loaded file ---------- */
   var USERDB_KEY = 'db15.userdb.v1';
   function loadUserDb() {
@@ -354,9 +356,10 @@
         '<td class="mono">' + (t ? t.freq + ' ' + t.pol : '—') + '</td>' +
         '<td>' + (c.scrambled ? '<span class="tag red">مشفرة</span>' : '<span class="tag grn">مفتوحة</span>') + '</td>' +
         '<td class="num">' + (c.fav || '') + '</td>' +
-        '<td class="act"><button data-a="up" title="فوق">▲</button><button data-a="down" title="تحت">▼</button>' +
-        '<button data-a="pin" title="تثبيت في المكان">' + (pinned.indexOf(c) >= 0 ? '★' : '☆') + '</button>' +
-        '<button data-a="del" class="danger" title="حذف">✕</button></td>';
+        '<td class="act"><button data-a="up" title="حرّك لفوق">' + ICO('up') + '</button>' +
+        '<button data-a="down" title="حرّك لتحت">' + ICO('down') + '</button>' +
+        '<button data-a="pin" title="ثبّت القناة في مكانها">' + (pinned.indexOf(c) >= 0 ? ICO('star') : ICO('star')) + '</button>' +
+        '<button data-a="del" class="danger" title="احذف القناة">' + ICO('trash') + '</button></td>';
       var inp = tr.querySelector('.nm'), nb = tr.querySelector('.nb');
       nbData(inp, nb);
       inp.addEventListener('input', function () { nbData(inp, nb); });
@@ -365,7 +368,7 @@
         var want = inp.value, lim = nameLimit(want);
         if (nameBytes(want) > lim) { want = cutName(want, lim); toast('الاسم اتقص عند ' + lim + ' حرف (حد الخانة)'); }
         c.name = want;
-        inp.value = c.name; nbData(inp, nb);
+        inp.value = c.name; inp.setAttribute('value', c.name); nbData(inp, nb);
         renderStats(); scheduleSave();
       });
       tr.querySelector('[data-a=up]').onclick = function (e) { e.stopPropagation(); moveChannel(c, -1); };
@@ -427,7 +430,7 @@
         '<td><input class="fq mono" value="' + t.freq + '"></td><td class="mono">' + t.pol + '</td>' +
         '<td><input class="sr mono" value="' + t.sr + '"></td>' +
         '<td>' + (sat ? esc(sat.name) : t.satIdx) + '</td><td class="num">' + counts[i] + '</td>' +
-        '<td class="act"><button data-a="del" class="danger">✕</button></td>';
+        '<td class="act"><button data-a="del" class="danger" title="احذف التردد">'+ICO('trash')+'</button></td>';
       tr.querySelector('.fq').addEventListener('change', function (e) {
         var v = parseInt(e.target.value, 10); if (!v) { e.target.value = t.freq; return; } pushUndo(); t.freq = v; renderAll();
       });
@@ -1362,11 +1365,15 @@
     if (el('btnThemeDark')) el('btnThemeDark').onclick = function () { setTheme('dark'); };
     if (el('dirSel')) el('dirSel').onchange = function () { setDir(this.value); };
     el('file').addEventListener('change', function () { if (this.files.length) handleFiles(this.files); this.value = ''; });
-    el('impFile').addEventListener('change', function () { if (this.files.length) handleDataFile(this.files[0]); this.value = ''; });
+    el('impFile').addEventListener('change', function () {
+      if (this.files.length) { if (el('impFileName')) el('impFileName').textContent = this.files[0].name; handleDataFile(this.files[0]); }
+      this.value = '';
+    });
     el('mergeFile').addEventListener('change', function () {
       if (!this.files.length) return;
       var f = this.files[0];
       if (!db) { toast('افتح ملف db.bin الأول'); return; }
+      if (el('mergeFileName')) el('mergeFileName').textContent = f.name;
       queue.merge.push(f); renderQueue(); openMergeFile(f); this.value = '';
     });
     el('search').addEventListener('input', function (e) { filter = e.target.value.toLowerCase(); renderChannels(); });

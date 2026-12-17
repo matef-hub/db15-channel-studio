@@ -87,7 +87,8 @@ button.icon{min-width:36px;padding:0 11px}
 button.sm,.mini{height:30px;min-height:30px;padding:0 11px;font-size:12px;border-radius:9px;gap:6px}
 button:disabled{opacity:.45;cursor:not-allowed;transform:none}
 input,select,textarea{box-sizing:border-box}
-input[type=file]{border:0;background:transparent;padding:0;height:auto;font-size:13px;color:var(--mut);box-shadow:none}
+input[type=file],.filehid{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.fname{color:var(--mut);font-size:12.5px;font-weight:600;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 input[type=file]:focus{outline:none}
 input[type=file]::file-selector-button{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
@@ -186,7 +187,7 @@ input.nm:hover,input.fq:hover,input.sr:hover{border-color:var(--line2);backgroun
 input.nm:focus,input.fq:focus,input.sr:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--acc-soft);background:var(--panel)}
 input.fq,input.sr{width:88px;text-align:center}
 .act{width:126px}
-.act button{padding:2px 7px;margin-left:3px;border-radius:7px;font-size:11.5px;background:var(--panel);box-shadow:none}
+.act button{width:30px;min-width:30px;height:30px;min-height:30px;padding:0;gap:0;margin-left:3px;border-radius:8px;background:var(--panel);box-shadow:none}
 .tag{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800;background:var(--panel3);color:var(--mut);
   border:1px solid var(--line)}
 .tag.red{background:var(--red-soft);color:var(--red);border-color:var(--line)}
@@ -274,15 +275,38 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
 </style>
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v11m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5"/><path d="M4 12h9a6 6 0 0 1 6 6v1"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 7l5 5-5 5"/><path d="M20 12h-9a6 6 0 0 0-6 6v1"/></symbol>
+<symbol id="i-open" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-sort" viewBox="0 0 24 24"><path d="M4 7h13M4 12h9M4 17h5"/><path d="M18 12v7m0 0l-3-3m3 3l3-3"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3"/></symbol>
+<symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></symbol>
+<symbol id="i-csv" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4h11l3 3v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/><path d="M8 4v6h7V4M8 15h8"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m0 0l6-6m-6 6l-6-6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.5 5.2 5.5.8-4 3.9.9 5.6-4.9-2.6-4.9 2.6.9-5.6-4-3.9 5.5-.8z"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+<symbol id="i-learn" viewBox="0 0 24 24"><path d="M12 4v10m0 0l-4-4m4 4l4-4"/><path d="M5 18h14"/></symbol>
+</defs></svg>
 <header>
   <div class="hrow">
     <div class="brand"><span class="logo">db</span><span>Sunplus Channel Studio<span class="sub"> — محرر قنوات db15</span></span></div>
     <div class="spacer"></div>
     <div class="themebar"><button class="tbtn on" id="btnThemeLight">فاتح</button><button class="tbtn" id="btnThemeDark">غامق</button></div>
     <select id="langSel" class="langsel"><option value="ar">العربية</option><option value="en">English</option></select>
-    <button id="btnUndo" class="icon" title="تراجع">↶ تراجع</button>
-    <button id="btnRedo" class="icon" title="إعادة">↷ إعادة</button>
-    <button id="btnSave" class="primary">تنزيل db.bin</button>
+    <button id="btnUndo" title="تراجع"><svg class="ico" aria-hidden="true"><use href="#i-undo"/></svg>تراجع</button>
+    <button id="btnRedo" title="إعادة"><svg class="ico" aria-hidden="true"><use href="#i-redo"/></svg>إعادة</button>
+    <button id="btnSave" class="primary"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>تنزيل db.bin</button>
   </div>
   <div class="chips"><span class="chiprow" id="stats"></span><span class="chiprow" id="meta"></span></div>
 </header>
@@ -290,7 +314,8 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
 <div id="drop">
   <h2>اسحب ملف db.bin هنا</h2>
   <p>أو اختار الملف من جهازك. تقدر تسحب كذا ملف مرة واحدة: أول ملف بيتفتح، والباقي بيتضاف كملفات دمج. كل حاجة بتشتغل محليًا: مفيش إنترنت، ومفيش رفع لأي مكان.</p>
-  <input type="file" id="file" accept=".bin,application/octet-stream" multiple>
+  <input type="file" id="file" accept=".bin,application/octet-stream" multiple class="filehid">
+  <label class="btn primary" for="file"><svg class="ico" aria-hidden="true"><use href="#i-open"/></svg>افتح ملف db.bin</label>
   <div id="restoreBox" class="hidden">
     <b id="restTitle">آخر جلسة محفوظة</b>
     <span id="restSub"></span>
@@ -313,10 +338,10 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
           <input type="search" id="search" placeholder="ابحث باسم القناة…">
           <span class="count" id="chcount"></span>
           <div class="spacer"></div>
-          <button id="btnSort">ترتيب حسب الفئة</button>
-          <button id="btnScr" class="danger">حذف المشفرة</button>
-          <button id="btnDup" class="danger">حذف المكرر</button>
-          <button id="btnTest" class="danger">حذف Test</button>
+          <button id="btnSort"><svg class="ico" aria-hidden="true"><use href="#i-sort"/></svg>ترتيب حسب الفئة</button>
+          <button id="btnScr" class="danger"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>حذف المشفرة</button>
+          <button id="btnDup" class="danger"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>حذف المكرر</button>
+          <button id="btnTest" class="danger"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg>حذف Test</button>
         </div>
         <div class="selbar hidden" id="selBar">
           <b id="selN"></b>
@@ -343,7 +368,7 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
           <h3 style="border:none;padding:0;margin:0">مقارنة تردداتك بقاعدة الترددات <span class="count" id="dbdate"></span></h3>
           <div class="spacer"></div>
           <span class="count" id="cmpWhen"></span>
-          <button id="btnRecompare">إعادة المقارنة</button> <button id="btnLearnAll">تعلّم تردداتي المشغولة</button>
+          <button id="btnRecompare"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg>إعادة المقارنة</button> <button id="btnLearnAll"><svg class="ico" aria-hidden="true"><use href="#i-learn"/></svg>تعلّم تردداتي المشغولة</button>
         </div>
         <div class="hint">المقارنة بتشتغل تلقائي أول ما الملف يتحمل، وأوفلاين على القاعدة المحفوظة — مش بتيجي بيانات من الإنترنت وقت التشغيل.</div>
       </div>
@@ -414,8 +439,8 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
           <h3>تصدير</h3>
           <p class="hint">نزّل القنوات والترددات في ملف إكسل (شيتين)، عدّل براحتك، وارجع استورد. نفس الأعمدة بترجع زي ما هي.</p>
           <div class="row">
-            <button id="btnXlsx">تنزيل Excel (xlsx)</button>
-            <button id="btnCsv">تنزيل CSV</button>
+            <button id="btnXlsx"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg>تنزيل Excel (xlsx)</button>
+            <button id="btnCsv"><svg class="ico" aria-hidden="true"><use href="#i-csv"/></svg>تنزيل CSV</button>
             <span class="count" id="expInfo"></span>
           </div>
         </div>
@@ -423,7 +448,9 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
           <h3>استيراد من Excel / CSV</h3>
           <p class="hint">اختار الملف أو اسحبه على الصفحة. بنفحص الأعمدة، ونعرض الفروق قبل أي تطبيق.</p>
           <div class="row">
-            <input type="file" id="impFile" accept=".xlsx,.xlsm,.csv,.txt">
+            <input type="file" id="impFile" accept=".xlsx,.xlsm,.csv,.txt" class="filehid">
+            <label class="btn" for="impFile"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg>اختار ملف Excel أو CSV</label>
+            <span class="fname" id="impFileName">مفيش ملف مختار</span>
             <span class="count">لازم يكون فيه عمود «الاسم» للقنوات، أو «التردد» + «القطبية» للترددات.</span>
           </div>
         </div>
@@ -431,13 +458,13 @@ tbody tr.drop-after td{border-bottom:3px solid var(--acc)}
       <div class="card">
         <h3>دمج ملف قنوات تاني (db.bin)</h3>
         <p class="hint">افتح ملف db.bin تاني، ونعرض 3 قوايم للقنوات و3 للترددات: موجودة عندك، ناقصة عندك، مكررة — وتختار اللي يتضاف.</p>
-        <div class="row"><input type="file" id="mergeFile" accept=".bin"><span class="count" id="mergeInfo"></span></div>
+        <div class="row"><input type="file" id="mergeFile" accept=".bin" class="filehid"><label class="btn" for="mergeFile"><svg class="ico" aria-hidden="true"><use href="#i-open"/></svg>اختار ملف db.bin تاني</label><span class="fname" id="mergeFileName">مفيش ملف مختار</span><span class="count" id="mergeInfo"></span></div>
         <div id="queueMerge"></div>
       </div>
       <div class="card">
         <h3>الجلسة</h3>
         <div class="row">
-          <button id="btnSessSave">احفظ الجلسة</button>
+          <button id="btnSessSave"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg>احفظ الجلسة</button>
           <button id="btnSessRestore">استرجع آخر حفظ</button>
           <button id="btnSessClear" class="danger">امسح المحفوظ</button>
           <span class="count" id="sessInfo"></span>
