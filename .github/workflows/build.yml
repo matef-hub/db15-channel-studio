@@ -39,7 +39,7 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Publish portable exe
-        run: dotnet publish src/DB15ChannelStudio/DB15ChannelStudio.csproj -c Release -o out -p:Version=1.0.1
+        run: dotnet publish src/DB15ChannelStudio/DB15ChannelStudio.csproj -c Release -o out -p:Version=1.0.2
 
       - name: Assemble dist
         run: |
@@ -58,7 +58,7 @@ jobs:
       - name: SHA256 checksums
         run: |
           $lines = @()
-          foreach ($f in @("dist\DB15ChannelStudio-Setup-1.0.1.exe", "dist\DB15ChannelStudio.exe")) {
+          foreach ($f in @("dist\DB15ChannelStudio-Setup-1.0.2.exe", "dist\DB15ChannelStudio.exe")) {
             if (Test-Path $f) {
               $h = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
               $lines += "$h  $(Split-Path $f -Leaf)"
@@ -69,9 +69,9 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: DB15ChannelStudio-1.0.1
+          name: DB15ChannelStudio-1.0.2
           path: |
-            dist/DB15ChannelStudio-Setup-1.0.1.exe
+            dist/DB15ChannelStudio-Setup-1.0.2.exe
             dist/DB15ChannelStudio.exe
             SHA256SUMS.txt
 
@@ -79,14 +79,33 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          name: DB15 Channel Studio 1.0.1
+          name: DB15 Channel Studio 1.0.2
           body: |
-            DB15 Channel Studio 1.0.1 — محرر قنوات أجهزة الاستقبال (db15)، يعمل أوفلاين.
+            DB15 Channel Studio 1.0.2 — واجهة جديدة: أربع خطوات مرقّمة بدل سبع تابات، وزر واحد بشكل موحّد، وعائلة أيقونات واحدة.
 
-            - `DB15ChannelStudio-Setup-1.0.1.exe` — مثبّت (Program Files، اختصار سطح المكتب وقائمة ابدأ، إزالة من Add/Remove Programs).
+            ## الواجهة الجديدة
+
+            - أربع خطوات مرقّمة في الشريط العلوي: 1 الملف ← 2 المراجعة ← 3 القنوات ← 4 القاعدة. كل خطوة بتعرض اللي محتاجه بس، وتقدر تتنقّل بينها في أي وقت.
+            - نظام أزرار واحد: كل زرار في التطبيق component واحد بارتفاع ثابت (36px للعادي و44px للرئيسي)، والأيقونة جوّه الزرار 16px وثابتة الحجم، والنص الطويل بيتقصّر بنقاط بدل ما يكسر سطر الزرار.
+            - عائلة أيقونات واحدة: أيقونة واحدة معبّرة لكل زرار، بنفس السماكة ونفس المقاس، بدل أيقونات مختلطة من مكتبات مختلفة.
+            - اختيار الملف بالعربي: زرار واضح بدل حقل الملف الافتراضي بالإنجليزي، وبعد الاختيار بيظهر اسم الملف ومقاسه.
+            - الصفوف الفاضية: الجداول مبقاش فيها صفوف فاضية، والحالة الفاضية ليها رسالة واضحة.
+            - الثيمات: Nebula (افتراضي)، فاتح، غامق — ومقروء على شاشة 1366×768.
+
+            ## إصلاحات 1.0.1 موجودة هنا كمان
+
+            مطابقة الترددات واحد-لواحد، ومنع مطابقة ترددات الـfeeds، وسماحية القمر 0.35°، وتسمية أوضح لأقسام الترددات، ومنع حذف تردد عليه قنوات، وتعلّم الترددات من ملفك، وإصلاح عرض FEC.
+
+            ## الملفات
+
+            - `DB15ChannelStudio-Setup-1.0.2.exe` — مثبّت (Program Files، اختصار سطح المكتب وقائمة ابدأ، إزالة من Add/Remove Programs).
             - `DB15ChannelStudio.exe` — نسخة portable بدون تثبيت.
             - `SHA256SUMS.txt` — بصمات SHA-256 للملفين.
+
+            ## ملاحظة مهمة
+
+            التحقق على مستوى الملف بس: إعادة الكتابة مطابقة 100% للأصل (0 بايت مختلف)، وده مش اختبار إن الرسيفر هيقبل ملف معدّل. خد نسخة من ملفك الأصلي قبل أي كتابة.
           files: |
-            dist/DB15ChannelStudio-Setup-1.0.1.exe
+            dist/DB15ChannelStudio-Setup-1.0.2.exe
             dist/DB15ChannelStudio.exe
             SHA256SUMS.txt
