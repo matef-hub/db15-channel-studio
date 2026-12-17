@@ -1,0 +1,2901 @@
+{
+"generated": "2026-12-16",
+"sources": [
+{
+"name": "LyngSat",
+"page": "Nilesat 201",
+"url": "https://www.lyngsat.com/Nilesat-201.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Nilesat 301",
+"url": "https://www.lyngsat.com/Nilesat-301.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Eutelsat 7 West A",
+"url": "https://www.lyngsat.com/Eutelsat-7-West-A.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Eutelsat 8 West B",
+"url": "https://www.lyngsat.com/Eutelsat-8-West-B.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Hotbird 13F/13G",
+"url": "https://www.lyngsat.com/Hotbird-13F-13G.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Badr 5/7/8 + Es'hail 2",
+"url": "https://www.lyngsat.com/Badr-4-5-6.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Eutelsat 9B",
+"url": "https://www.lyngsat.com/Eutelsat-9B.html",
+"pulled": "2026-12-16"
+},
+{
+"name": "LyngSat",
+"page": "Astra 4A",
+"url": "https://www.lyngsat.com/Astra-4A.html",
+"pulled": "2026-12-16"
+}
+],
+"positions": [
+{
+"key": "7W",
+"lon": -7.0,
+"tps": [
+{
+"freq": 10815,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "ViewMedia",
+"enc": "",
+"n": 27
+},
+{
+"freq": 10834,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Qatar TV",
+"enc": "",
+"n": 18
+},
+{
+"freq": 10873,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 12
+},
+{
+"freq": 10892,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 14
+},
+{
+"freq": 10922,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "TDA",
+"enc": "",
+"n": 15
+},
+{
+"freq": 11158,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 5000,
+"fec": "9/1",
+"provider": "SNRT",
+"enc": "",
+"n": 8
+},
+{
+"freq": 11219,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "MBC",
+"enc": "",
+"n": 8
+},
+{
+"freq": 11258,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 9
+},
+{
+"freq": 11277,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat",
+"enc": "",
+"n": 7
+},
+{
+"freq": 11296,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Eutelsat",
+"enc": "",
+"n": 9
+},
+{
+"freq": 11315,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 8
+},
+{
+"freq": 11334,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 1
+},
+{
+"freq": 11354,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat",
+"enc": "",
+"n": 22
+},
+{
+"freq": 11373,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 9
+},
+{
+"freq": 11392,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 9
+},
+{
+"freq": 11411,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Abu Dhabi Media Network",
+"enc": "",
+"n": 16
+},
+{
+"freq": 11430,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 7
+},
+{
+"freq": 11449,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 15
+},
+{
+"freq": 11475,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "SNRT",
+"enc": "",
+"n": 9
+},
+{
+"freq": 11488,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 3
+},
+{
+"freq": 11514,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "SNRT",
+"enc": "",
+"n": 10
+},
+{
+"freq": 11526,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "EClutch",
+"enc": "Verimatrix (B) Nagravision Viaccess",
+"n": 8
+},
+{
+"freq": 11559,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "MBC",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11603,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 13
+},
+{
+"freq": 11641,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 14
+},
+{
+"freq": 11658,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "2/3",
+"provider": "ONT",
+"enc": "",
+"n": 15
+},
+{
+"freq": 11680,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "TDA",
+"enc": "",
+"n": 19
+},
+{
+"freq": 11747,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11766,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 26
+},
+{
+"freq": 11785,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11804,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Nilesat",
+"enc": "",
+"n": 1
+},
+{
+"freq": 11823,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 12
+},
+{
+"freq": 11843,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 24
+},
+{
+"freq": 11862,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 8
+},
+{
+"freq": 11900,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 17
+},
+{
+"freq": 11919,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Al Kass",
+"enc": "",
+"n": 4
+},
+{
+"freq": 11938,
+"pol": "V",
+"system": "DVB-S",
+"sr": 30000,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 13
+},
+{
+"freq": 11958,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Jordan Media City",
+"enc": "",
+"n": 26
+},
+{
+"freq": 11977,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 5
+},
+{
+"freq": 12015,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 13
+},
+{
+"freq": 12034,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 14
+},
+{
+"freq": 12054,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 17
+},
+{
+"freq": 12092,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12111,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "OSN TV",
+"enc": "Verimatrix (B) Nagravision",
+"n": 1
+},
+{
+"freq": 12130,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Oman TV",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12149,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Saudi Broadcasting Authority",
+"enc": "",
+"n": 21
+},
+{
+"freq": 12169,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "OSN TV",
+"enc": "Verimatrix (B) Nagravision",
+"n": 0
+},
+{
+"freq": 12207,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 9
+},
+{
+"freq": 12226,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Rotana",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12245,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "BeIn",
+"enc": "Irdeto Videoguard",
+"n": 2
+},
+{
+"freq": 12284,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Saudi Broadcasting Authority",
+"enc": "",
+"n": 22
+},
+{
+"freq": 12303,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12322,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Du",
+"enc": "",
+"n": 8
+},
+{
+"freq": 12360,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Asharq",
+"enc": "",
+"n": 8
+},
+{
+"freq": 12380,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "OSN TV",
+"enc": "Verimatrix (B) Nagravision",
+"n": 0
+},
+{
+"freq": 12399,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12418,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Dubai Media",
+"enc": "",
+"n": 9
+}
+]
+},
+{
+"key": "8W",
+"lon": -8.0,
+"tps": [
+{
+"freq": 10727,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Gulfsat",
+"enc": "",
+"n": 13
+},
+{
+"freq": 10971,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "My TV",
+"enc": "",
+"n": 19
+},
+{
+"freq": 10971,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Aljazeera",
+"enc": "",
+"n": 8
+},
+{
+"freq": 11013,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "BeIn",
+"enc": "Irdeto Videoguard",
+"n": 2
+},
+{
+"freq": 11013,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Sharjah Broadcasting Authority",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11054,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "BeIn",
+"enc": "Irdeto Videoguard",
+"n": 2
+},
+{
+"freq": 11054,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Kuwait TV",
+"enc": "",
+"n": 15
+},
+{
+"freq": 11096,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "ViewMedia",
+"enc": "",
+"n": 22
+},
+{
+"freq": 11137,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 5
+},
+{
+"freq": 11137,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "",
+"enc": "",
+"n": 23
+},
+{
+"freq": 11179,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 12
+},
+{
+"freq": 11471,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "MBC",
+"enc": "",
+"n": 15
+},
+{
+"freq": 11554,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat",
+"enc": "",
+"n": 20
+},
+{
+"freq": 11564,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "My TV",
+"enc": "",
+"n": 16
+},
+{
+"freq": 11637,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Eutelsat",
+"enc": "",
+"n": 29
+},
+{
+"freq": 11678,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Gulfsat",
+"enc": "",
+"n": 49
+},
+{
+"freq": 12519,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2270,
+"fec": "8/9",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12521,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Aljazeera",
+"enc": "",
+"n": 7
+},
+{
+"freq": 12527,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 4800,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12531,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3600,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12536,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3400,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12546,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3400,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12552,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2400,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12555,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3400,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12559,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3400,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12563,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Iraqi Media Network",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12563,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 27
+},
+{
+"freq": 12592,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12600,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12604,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "BeIn",
+"enc": "Irdeto Videoguard",
+"n": 2
+},
+{
+"freq": 12604,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Eutelsat MENA",
+"enc": "",
+"n": 9
+},
+{
+"freq": 12611,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2800,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12630,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2267,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12635,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2250,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12639,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2255,
+"fec": "5/6",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12646,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Palsat",
+"enc": "",
+"n": 27
+},
+{
+"freq": 12658,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2666,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12661,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 2666,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12687,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "7/8",
+"provider": "Menasat",
+"enc": "",
+"n": 17
+},
+{
+"freq": 12687,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Gulfsat",
+"enc": "",
+"n": 23
+},
+{
+"freq": 12712,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12720,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3600,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12725,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3600,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12729,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Nilesat",
+"enc": "",
+"n": 1
+},
+{
+"freq": 12729,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 4
+}
+]
+},
+{
+"key": "13E",
+"lon": 13.0,
+"tps": [
+{
+"freq": 10719,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Canal+ Polska",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 1
+},
+{
+"freq": 10727,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "",
+"enc": "",
+"n": 9
+},
+{
+"freq": 10758,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Polsat Box",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 4
+},
+{
+"freq": 10775,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 29900,
+"fec": "2/3",
+"provider": "Kabelio",
+"enc": "Panaccess",
+"n": 4
+},
+{
+"freq": 10796,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Canal+ Polska",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 4
+},
+{
+"freq": 10802,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7500,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10813,
+"pol": "H",
+"system": "DVB-S2",
+"sr": 3674,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10819,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3674,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10824,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3674,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10827,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 9700,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10830,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10839,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10840,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7120,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10848,
+"pol": "H",
+"system": "DVB-S2 QPSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10848,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10857,
+"pol": "H",
+"system": "DVB-S2",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10867,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 10873,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "SNRT",
+"enc": "",
+"n": 25
+},
+{
+"freq": 10892,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Bis TV",
+"enc": "Conax Nagravision Panaccess Viaccess",
+"n": 1
+},
+{
+"freq": 10911,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Polsat Box",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 0
+},
+{
+"freq": 10930,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess Videoguard",
+"n": 14
+},
+{
+"freq": 10949,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Svoboda Satellite",
+"enc": "",
+"n": 15
+},
+{
+"freq": 10971,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 29700,
+"fec": "2/3",
+"provider": "Kabelio",
+"enc": "Panaccess Viaccess",
+"n": 27
+},
+{
+"freq": 10992,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "2/3",
+"provider": "RAI",
+"enc": "",
+"n": 19
+},
+{
+"freq": 11013,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 29900,
+"fec": "3/4",
+"provider": "RAI",
+"enc": "Nagravision",
+"n": 28
+},
+{
+"freq": 11034,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Globecast",
+"enc": "",
+"n": 15
+},
+{
+"freq": 11039,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(EBU feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11045,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11051,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11059,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7120,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11060,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11067,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11068,
+"pol": "H",
+"system": "DVB-S2",
+"sr": 7120,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11072,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 3674,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11079,
+"pol": "V",
+"system": "DVB-S2",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11082,
+"pol": "H",
+"system": "DVB-S2",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11089,
+"pol": "V",
+"system": "DVB-S2",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11091,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11100,
+"pol": "H",
+"system": "DVB-S2",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11109,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11117,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Polsat Box",
+"enc": "Conax Irdeto Nagravision Viaccess",
+"n": 0
+},
+{
+"freq": 11137,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Arqiva",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11158,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Polsat Box",
+"enc": "Conax Irdeto Nagravision Viaccess",
+"n": 0
+},
+{
+"freq": 11179,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Telespazio",
+"enc": "",
+"n": 13
+},
+{
+"freq": 11189,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 9874,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11197,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 4820,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11204,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 7120,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11212,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 9874,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11251,
+"pol": "V",
+"system": "DVB-S",
+"sr": 4300,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11258,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Skydance",
+"enc": "Conax Irdeto Nagravision Viaccess Videoguard",
+"n": 11
+},
+{
+"freq": 11278,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Canal+ Polska",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess Videoguard Verimatrix",
+"n": 0
+},
+{
+"freq": 11296,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "STN",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11334,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Skydance",
+"enc": "Irdeto Nagravision Viaccess Videoguard Verimatrix",
+"n": 0
+},
+{
+"freq": 11373,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "",
+"enc": "",
+"n": 14
+},
+{
+"freq": 11393,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Skydance",
+"enc": "Conax Irdeto Nagravision Viaccess Videoguard",
+"n": 12
+},
+{
+"freq": 11411,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 22
+},
+{
+"freq": 11432,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 29900,
+"fec": "3/4",
+"provider": "Mediaset",
+"enc": "Nagravision Videoguard",
+"n": 17
+},
+{
+"freq": 11449,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Canal+ Polska",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 0
+},
+{
+"freq": 11488,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Canal+ Polska",
+"enc": "Conax Irdeto Mediaguard Nagravision Viaccess",
+"n": 7
+},
+{
+"freq": 11508,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Skydance",
+"enc": "Conax Irdeto Nagravision Viaccess",
+"n": 5
+},
+{
+"freq": 11566,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 29900,
+"fec": "3/4",
+"provider": "Globecast",
+"enc": "",
+"n": 6
+},
+{
+"freq": 11585,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "CCTV",
+"enc": "",
+"n": 7
+},
+{
+"freq": 11591,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7120,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11601,
+"pol": "H",
+"system": "DVB-S2",
+"sr": 4900,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11607,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11608,
+"pol": "V",
+"system": "DVB-S2 QPSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11613,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11614,
+"pol": "V",
+"system": "DVB-S2 QPSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11619,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11620,
+"pol": "V",
+"system": "DVB-S2 QPSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11628,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11629,
+"pol": "V",
+"system": "DVB-S2",
+"sr": 7500,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11638,
+"pol": "V",
+"system": "DVB-S2 QPSK",
+"sr": 4300,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11641,
+"pol": "H",
+"system": "DVB-S",
+"sr": 2222,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11646,
+"pol": "H",
+"system": "DVB-S2 QPSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11652,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11658,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11662,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Telespazio",
+"enc": "",
+"n": 22
+},
+{
+"freq": 11666,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 5000,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11677,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11686,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11695,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11727,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 29900,
+"fec": "3/4",
+"provider": "Globecast",
+"enc": "",
+"n": 18
+},
+{
+"freq": 11747,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Du",
+"enc": "",
+"n": 10
+},
+{
+"freq": 11766,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 29900,
+"fec": "3/4",
+"provider": "RAI",
+"enc": "",
+"n": 10
+},
+{
+"freq": 11785,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Eutelsat",
+"enc": "",
+"n": 0
+}
+]
+},
+{
+"key": "26E",
+"lon": 26.0,
+"tps": [
+{
+"freq": 11310,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 25
+},
+{
+"freq": 11747,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Jordan Media City",
+"enc": "",
+"n": 5
+},
+{
+"freq": 11785,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Arabsat",
+"enc": "",
+"n": 8
+},
+{
+"freq": 11862,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Du",
+"enc": "",
+"n": 17
+},
+{
+"freq": 11881,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "IRIB",
+"enc": "",
+"n": 58
+},
+{
+"freq": 11900,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "IRIB",
+"enc": "",
+"n": 16
+},
+{
+"freq": 11919,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Asharq",
+"enc": "",
+"n": 7
+},
+{
+"freq": 11938,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Jordan Media City",
+"enc": "",
+"n": 10
+},
+{
+"freq": 11958,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Palsat",
+"enc": "",
+"n": 16
+},
+{
+"freq": 11977,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Twofour54",
+"enc": "",
+"n": 11
+},
+{
+"freq": 11996,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Arabsat",
+"enc": "",
+"n": 14
+},
+{
+"freq": 12054,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Jordan Media City",
+"enc": "",
+"n": 13
+},
+{
+"freq": 12073,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Arabsat",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12092,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Profen",
+"enc": "",
+"n": 2
+},
+{
+"freq": 12111,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Du",
+"enc": "",
+"n": 2
+},
+{
+"freq": 12130,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Dubai Media",
+"enc": "",
+"n": 9
+},
+{
+"freq": 12149,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Saudi Broadcasting Authority",
+"enc": "",
+"n": 21
+},
+{
+"freq": 12169,
+"pol": "V",
+"system": "DVB-S2 QPSK",
+"sr": 22000,
+"fec": "3/4",
+"provider": "Qatar TV",
+"enc": "",
+"n": 13
+},
+{
+"freq": 12226,
+"pol": "H",
+"system": "DVB-S2 QPSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Bahrain TV",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12245,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Al Kass",
+"enc": "",
+"n": 4
+},
+{
+"freq": 12265,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "IRIB",
+"enc": "",
+"n": 36
+},
+{
+"freq": 12265,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "",
+"enc": "",
+"n": 17
+},
+{
+"freq": 12284,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "IRIB",
+"enc": "",
+"n": 16
+},
+{
+"freq": 12284,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "5/6",
+"provider": "MBC",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12303,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 32000,
+"fec": "3/4",
+"provider": "IRIB",
+"enc": "",
+"n": 4
+}
+]
+},
+{
+"key": "9E",
+"lon": 9.0,
+"tps": [
+{
+"freq": 11727,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "A1 Telekom Austria",
+"enc": "Viaccess",
+"n": 2
+},
+{
+"freq": 11785,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Canal+ Germany",
+"enc": "Conax Nagravision Videoguard",
+"n": 1
+},
+{
+"freq": 11823,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Skylogic",
+"enc": "Viaccess Xcrypt",
+"n": 10
+},
+{
+"freq": 11843,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/5",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 0
+},
+{
+"freq": 11861,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Canal+ Germany",
+"enc": "Conax Nagravision Videoguard",
+"n": 1
+},
+{
+"freq": 11881,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Skydance",
+"enc": "Viaccess",
+"n": 10
+},
+{
+"freq": 11900,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 27
+},
+{
+"freq": 11919,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Skydance",
+"enc": "Viaccess",
+"n": 6
+},
+{
+"freq": 11938,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 1
+},
+{
+"freq": 11958,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 20
+},
+{
+"freq": 11977,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "3/4",
+"provider": "Canal+ Germany",
+"enc": "Conax",
+"n": 1
+},
+{
+"freq": 11996,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Globecast",
+"enc": "",
+"n": 5
+},
+{
+"freq": 12015,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Canal+ Germany",
+"enc": "Conax Nagravision Videoguard",
+"n": 2
+},
+{
+"freq": 12034,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Globecast",
+"enc": "",
+"n": 7
+},
+{
+"freq": 12054,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 2
+},
+{
+"freq": 12092,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "3/4",
+"provider": "Arqiva",
+"enc": "Viaccess",
+"n": 7
+},
+{
+"freq": 12111,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "Cairo Communication",
+"enc": "",
+"n": 10
+},
+{
+"freq": 12111,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 30
+},
+{
+"freq": 12111,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 7
+},
+{
+"freq": 12149,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "Mediaset",
+"enc": "",
+"n": 6
+},
+{
+"freq": 12149,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "Mediaset",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12169,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 1
+},
+{
+"freq": 12207,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 0
+},
+{
+"freq": 12226,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 15
+},
+{
+"freq": 12226,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 1
+},
+{
+"freq": 12226,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 20
+},
+{
+"freq": 12226,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 16
+},
+{
+"freq": 12226,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "5/6",
+"provider": "ZeonBud",
+"enc": "",
+"n": 10
+},
+{
+"freq": 12226,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "5/6",
+"provider": "ZeonBud",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12245,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Canal+ Germany",
+"enc": "Conax Nagravision Videoguard",
+"n": 1
+},
+{
+"freq": 12284,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 0
+},
+{
+"freq": 12303,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "RL Piemonte 1",
+"enc": "",
+"n": 15
+},
+{
+"freq": 12303,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12303,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 14
+},
+{
+"freq": 12303,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "5/6",
+"provider": "ZeonBud",
+"enc": "",
+"n": 11
+},
+{
+"freq": 12303,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "5/6",
+"provider": "ZeonBud",
+"enc": "",
+"n": 8
+},
+{
+"freq": 12341,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "Persidera",
+"enc": "",
+"n": 13
+},
+{
+"freq": 12341,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "Persidera",
+"enc": "",
+"n": 14
+},
+{
+"freq": 12341,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "Persidera",
+"enc": "",
+"n": 23
+},
+{
+"freq": 12380,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "RL Liguria 1",
+"enc": "",
+"n": 14
+},
+{
+"freq": 12380,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 14
+},
+{
+"freq": 12380,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 31400,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 22
+},
+{
+"freq": 12399,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "2/3",
+"provider": "Magenta TV",
+"enc": "Videoguard",
+"n": 1
+},
+{
+"freq": 12466,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 41950,
+"fec": "2/3",
+"provider": "RL Valle d'Aosta",
+"enc": "",
+"n": 6
+},
+{
+"freq": 12466,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 41950,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12466,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 41950,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 16
+},
+{
+"freq": 12466,
+"pol": "V",
+"system": "DVB-S2 16APSK",
+"sr": 41950,
+"fec": "2/3",
+"provider": "",
+"enc": "",
+"n": 2
+}
+]
+},
+{
+"key": "4.8E",
+"lon": 4.8,
+"tps": [
+{
+"freq": 11727,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "NEP Connect",
+"enc": "Irdeto",
+"n": 10
+},
+{
+"freq": 11766,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "Viasat Ukraina",
+"enc": "BISS 1 Verimatrix",
+"n": 7
+},
+{
+"freq": 11785,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Home 3",
+"enc": "Videoguard",
+"n": 0
+},
+{
+"freq": 11938,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Home 3",
+"enc": "Videoguard",
+"n": 2
+},
+{
+"freq": 11958,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "Home 3",
+"enc": "Videoguard",
+"n": 0
+},
+{
+"freq": 11977,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 27500,
+"fec": "5/6",
+"provider": "{}",
+"enc": "",
+"n": 0
+},
+{
+"freq": 11996,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "",
+"enc": "",
+"n": 1
+},
+{
+"freq": 12073,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "SES Ukraine",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12073,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "RRT",
+"enc": "BISS",
+"n": 10
+},
+{
+"freq": 12073,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "RRT",
+"enc": "",
+"n": 1
+},
+{
+"freq": 12130,
+"pol": "V",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "SES Ukraine",
+"enc": "",
+"n": 10
+},
+{
+"freq": 12207,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "Viasat Ukraina",
+"enc": "Verimatrix",
+"n": 0
+},
+{
+"freq": 12418,
+"pol": "H",
+"system": "DVB-S",
+"sr": 27500,
+"fec": "3/4",
+"provider": "NEP Connect",
+"enc": "Irdeto",
+"n": 5
+},
+{
+"freq": 12437,
+"pol": "V",
+"system": "DVB-S2 8PSK",
+"sr": 30000,
+"fec": "2/3",
+"provider": "Inter Media Grup",
+"enc": "",
+"n": 12
+},
+{
+"freq": 12534,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12565,
+"pol": "V",
+"system": "DVB-S2 QPSK",
+"sr": 30000,
+"fec": "5/6",
+"provider": "Satelio",
+"enc": "Panaccess",
+"n": 7
+},
+{
+"freq": 12600,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 3750,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12670,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 4937,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12676,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 5000,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12689,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 7200,
+"fec": "3/4",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+},
+{
+"freq": 12696,
+"pol": "H",
+"system": "DVB-S2 8PSK",
+"sr": 3600,
+"fec": "2/3",
+"provider": "(feeds)",
+"enc": "",
+"n": 0
+}
+]
+}
+]
+}

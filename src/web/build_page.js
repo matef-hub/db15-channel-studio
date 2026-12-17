@@ -1,0 +1,12 @@
+const fs = require('fs');
+const dir = __dirname;
+const core = fs.readFileSync(dir + '/db.js', 'utf8');
+const data = fs.readFileSync(dir + '/data.js', 'utf8');
+const ord = fs.readFileSync(dir + '/order.js', 'utf8');
+const i18n = fs.readFileSync(dir + '/i18n.js', 'utf8');
+const app = fs.readFileSync(dir + '/app.js', 'utf8');
+const freq = 'window.FREQDB = ' + fs.readFileSync(dir + '/freqdb.json', 'utf8') + ';';
+let html = fs.readFileSync(dir + '/shell.html', 'utf8');
+html = html.replace('/*__FREQ__*/', () => freq).replace('/*__CORE__*/', () => core).replace('/*__I18N__*/', () => i18n).replace('/*__ORD__*/', () => ord).replace('/*__DATA__*/', () => data).replace('/*__APP__*/', () => app);
+fs.writeFileSync(dir + '/index.html', html);
+console.log('index.html', html.length, 'bytes');
