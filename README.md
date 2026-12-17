@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-1.0.0-2563eb">
+  <img alt="version" src="https://img.shields.io/badge/version-1.0.1-2563eb">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-0f9d6e">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0f1c2e">
   <img alt="offline" src="https://img.shields.io/badge/works-offline-7c3aed">
@@ -52,7 +52,7 @@
 
 | الملف | الاستخدام |
 |---|---|
-| `DB15ChannelStudio-Setup-1.0.0.exe` | مثبّت: Program Files، اختصار سطح المكتب وقائمة ابدأ، إزالة من Add/Remove Programs |
+| `DB15ChannelStudio-Setup-1.0.1.exe` | مثبّت: Program Files، اختصار سطح المكتب وقائمة ابدأ، إزالة من Add/Remove Programs |
 | `DB15ChannelStudio.exe` | نسخة portable بدون تثبيت |
 | `SHA256SUMS.txt` | بصمات SHA-256 للملفين |
 
