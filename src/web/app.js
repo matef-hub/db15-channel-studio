@@ -474,7 +474,7 @@
     el('deadBody').innerHTML = r.dead.length ? r.dead.map(function (x, k) {
       var n = db.tv.concat(db.radio).filter(function (c) { return c.tpIdx === x.u.i; }).length;
       return '<tr><td class="mono">' + x.u.t.freq + ' ' + x.u.t.pol + '</td><td>' + (x.pos ? x.pos.key : '—') + '</td><td class="num">' + n + '</td>' +
-        '<td>' + (n > 0 ? '<button class="primary" data-learn="' + k + '">أضف للقاعدة (من ملفك)</button> <span class="count">سيبها — القاعدة هي الناقصة</span>' : '<button class="danger" data-del="' + k + '">احذف التردد</button>') + '</td></tr>';
+        '<td>' + (n > 0 ? '<button data-learn="' + k + '">أضف للقاعدة (من ملفك)</button> <span class="count">سيبها — القاعدة هي الناقصة</span>' : '<button class="danger" data-del="' + k + '">احذف التردد</button>') + '</td></tr>';
     }).join('') : '<tr><td colspan="4" class="empty">كل تردداتك معروفة في القاعدة</td></tr>';
     el('dupBody').innerHTML = groups.length ? groups.slice(0, 200).map(function (g, k) {
       var tps = g.map(function (c) { var t = db.tps[c.tpIdx]; return t ? t.freq + ' ' + t.pol : '—'; }).join(' · ');
@@ -627,10 +627,13 @@
     el('satSel').innerHTML = db.sats.map(function (s, i) { return '<option value="' + i + '">' + i + ' — ' + esc(s.name) + '</option>'; }).join('');
     scheduleSave();
   }
+  var TABS = { file: ['data', 'tools'], review: ['compare', 'tps'], channels: ['channels'], db: ['freqdb', 'sats'] };
   function showTab(name) {
+    var pages = TABS[name] || [name];
     document.querySelectorAll('.tab').forEach(function (x) { x.classList.toggle('on', x.dataset.tab === name); });
     document.querySelectorAll('.page').forEach(function (x) { x.classList.add('hidden'); });
-    el('page-' + name).classList.remove('hidden');
+    pages.forEach(function (p) { var n = el('page-' + p); if (n) n.classList.remove('hidden'); });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   /* ---------- modal ---------- */
