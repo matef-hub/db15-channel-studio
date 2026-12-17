@@ -20,9 +20,7 @@ jobs:
           node-version: '20'
       - name: Rebuild the single-file page and run the tests
         run: |
-          mkdir -p tools
-          unzip -o tools.zip -d tools
-          cd tools
+          cd src/web
           node build_page.js
           node selftest.js
           node test_order.js || true
